@@ -49,8 +49,8 @@ def main() -> None:
         ch = string[i]
         stack.append(ch)
 
-        if i < t_len - 1:
-            continue
+        # if i < t_len - 1:
+        #     continue
 
         if stack[-1] != target[-1]:
             continue
