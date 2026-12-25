@@ -26,6 +26,15 @@ PyPy3으로 dfsR 재귀 빡세게 돌리면 메모리 초과가 난다. 이때�
 
 solved.ac에서 마라톤이나 CLASS를 푼 찌꺼기들
 
+#### Counter의 집합연산 B.1919번
+
+c1 = Counter("aabb") (a:2, b:2)이고, c2 = Counter("abbb") (a:1, b:3)
+
+c1 + c2 합치기 (덧셈) 각 문자의 개수를 더함 Counter({'b': 5, 'a': 3})  
+c1 - c2 차집합 (뺄셈) c1에서 c2 개수를 뺌 (0 이하는 버림) Counter({'a': 1})  
+c1 & c2 교집합 (공통 부분) 둘 중 더 적은 개수(min)만 남김 Counter({'b': 2, 'a': 1})  
+c1 | c2 합집합 (최대 커버) 둘 중 더 많은 개수(max)만 남김 Counter({'b': 3, 'a': 2})
+
 #### f-string
 
 `binum = f"{a[-4:]:0>4}{b[-4:]:0>4}{c[-4:]:0>4}"`
