@@ -26,6 +26,10 @@ PyPy3으로 dfsR 재귀 빡세게 돌리면 메모리 초과가 난다. 이때�
 
 solved.ac에서 마라톤이나 CLASS를 푼 찌꺼기들
 
+#### math.prod
+
+prod(list)를 하면 안에 있는 걸 전부 곱한 걸 반환한다. 존나 좋군
+
 #### Counter의 집합연산 B.1919번
 
 c1 = Counter("aabb") (a:2, b:2)이고, c2 = Counter("abbb") (a:1, b:3)
